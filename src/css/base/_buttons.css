@@ -1,5 +1,6 @@
 .button,
-.cta-buttons__button a {
+.cta-buttons__button a,
+.kg-button-card:not(.cta-buttons__button *) .kg-btn {
   align-items: center;
   border: var(--border-width--base) solid transparent;
   cursor: pointer;
@@ -25,7 +26,8 @@
 }
 
 .button--primary,
-.cta-buttons__primary a {
+.cta-buttons__primary a,
+.kg-button-card:not(.cta-buttons__button *) .kg-btn-accent {
   --bg-color: var(--color--button-primary);
 
   background-color: var(--color--button-primary);
@@ -73,4 +75,17 @@
 
 .button:disabled {
   cursor: not-allowed;
+}
+
+/* The CTA component handles the layout of its button cards. */
+.kg-button-card:not(.cta-buttons__button *) {
+  display: flex;
+}
+
+.kg-button-card.kg-align-left:not(.cta-buttons__button *) {
+  justify-content: flex-start;
+}
+
+.kg-button-card.kg-align-center:not(.cta-buttons__button *) {
+  justify-content: center;
 }
