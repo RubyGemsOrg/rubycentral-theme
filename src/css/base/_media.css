@@ -13,6 +13,22 @@
   width: 100%;
 }
 
+.post-template .post .kg-image-card:not(.kg-width-wide, .kg-width-full) {
+  margin-inline: auto;
+  max-width: min(100%, 40rem);
+  width: fit-content;
+
+  img {
+    /* Undo the base width above so Ghost's HTML width still applies. */
+    width: revert-layer;
+  }
+
+  figcaption {
+    /* Wrap the caption at the image width, even for small photos. */
+    contain: inline-size;
+  }
+}
+
 iframe {
   border: 0;
 }
