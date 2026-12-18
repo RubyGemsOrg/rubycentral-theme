@@ -1,0 +1,163 @@
+{
+  "db": [
+    {
+      "meta": {
+        "exported_on": 1790640000000,
+        "version": "6.63.0"
+      },
+      "data": {
+        "users": [
+          {
+            "id": "347b049994e3343a430045d8",
+            "name": "Ruby Together",
+            "slug": "ruby-together",
+            "email": "ruby-together@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "7b30a5e34139bca694615b99",
+            "name": "Ruby Central",
+            "slug": "ruby-central",
+            "email": "ruby-central@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "d79c85821f27c618f73a003a",
+            "name": "Lynn Cyrin",
+            "slug": "lynn-cyrin",
+            "email": "lynn-cyrin@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "d514b6f1dd94b2a66b1b634f",
+            "name": "Joel Watson",
+            "slug": "joel-watson",
+            "email": "joel-watson@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "89352b852c397aebe8c5fa35",
+            "name": "Stephanie Morillo",
+            "slug": "stephanie-morillo",
+            "email": "stephanie-morillo@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "c6f8242987bd676762f27321",
+            "name": "Christoph Olszowka",
+            "slug": "christoph-olszowka",
+            "email": "christoph-olszowka@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "8b43d5c519d3060e44020ff1",
+            "name": "David Rodriguez",
+            "slug": "david-rodriguez",
+            "email": "david-rodriguez@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "a6454da33a9356897f8e666b",
+            "name": "Colby Swandale",
+            "slug": "colby-swandale",
+            "email": "colby-swandale@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "5034f98b522eaf5c7ec403b3",
+            "name": "Coraline Ada Ehmke",
+            "slug": "coraline-ada-ehmke",
+            "email": "coraline-ada-ehmke@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          },
+          {
+            "id": "b6b0c126de00a4b89b5bdbdd",
+            "name": "Matthew Solt",
+            "slug": "matthew-solt",
+            "email": "matthew-solt@authors.invalid",
+            "status": "active",
+            "created_at": "2026-09-29 00:00:00",
+            "updated_at": "2026-09-29 00:00:00"
+          }
+        ],
+        "roles": [
+          {
+            "id": "583f11f808a94e3b039a6678",
+            "name": "Contributor",
+            "description": "Contributors"
+          }
+        ],
+        "roles_users": [
+          {
+            "id": "132a87359b112945c18b52eb",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "347b049994e3343a430045d8"
+          },
+          {
+            "id": "445e8058c9bbe5265d637f38",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "7b30a5e34139bca694615b99"
+          },
+          {
+            "id": "443eebb882c5d1a20bf9853e",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "d79c85821f27c618f73a003a"
+          },
+          {
+            "id": "d3bc5e86761ff69594374f75",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "d514b6f1dd94b2a66b1b634f"
+          },
+          {
+            "id": "fa805ee8a216579ce9dc05f7",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "89352b852c397aebe8c5fa35"
+          },
+          {
+            "id": "0210b7237a5fc39d4d3aa8c7",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "c6f8242987bd676762f27321"
+          },
+          {
+            "id": "4939f11e0779c6694dcf9d8a",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "8b43d5c519d3060e44020ff1"
+          },
+          {
+            "id": "9501b5067d557257f44ac9b7",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "a6454da33a9356897f8e666b"
+          },
+          {
+            "id": "acc1e7747b2e7214956a0aa9",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "5034f98b522eaf5c7ec403b3"
+          },
+          {
+            "id": "385ebab8ab09fd24421a4595",
+            "role_id": "583f11f808a94e3b039a6678",
+            "user_id": "b6b0c126de00a4b89b5bdbdd"
+          }
+        ]
+      }
+    }
+  ]
+}

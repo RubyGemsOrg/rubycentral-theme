@@ -1,0 +1,1810 @@
+{
+  "about": "Evidence-backed author mapping for 113 published posts tagged Import 2022-11-28, plus the October and November 2022 monthly updates. A person is attributed only when the full post text explicitly signs a closing, opening note, or contributor section; closing signers come first, then opening and section signers in text order, without duplicates. Named subjects, quoted sources, and the Ruby Together team are not individual authors. Unsigned posts use the Ruby Together placeholder before 2022-01-01 and the Ruby Central placeholder thereafter; Ghost requires at least one author. Current authors reflect the September 15, 2026 read-only database copy and are checked again by the script before changes.",
+  "posts": [
+    {
+      "slug": "announcing-ruby-together",
+      "title": "Announcing Ruby Together",
+      "published_at": "2015-03-17T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "announcing-the-rubygems-partnership",
+      "title": "Announcing The Rubygems Partnership",
+      "published_at": "2015-03-19T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "friends-of-ruby-together",
+      "title": "Friends Of Ruby Together",
+      "published_at": "2015-03-20T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "sponsoring-rubybench",
+      "title": "Sponsoring Rubybench",
+      "published_at": "2015-03-21T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "stripe-and-ruby-together",
+      "title": "Stripe and Ruby Together",
+      "published_at": "2015-04-02T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; André is mentioned as the founder"
+    },
+    {
+      "slug": "engine-yard-and-ruby-together",
+      "title": "Engine Yard and Ruby Together",
+      "published_at": "2015-04-03T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "david-radcliffe-joins-the-team",
+      "title": "David Radcliffe Joins The Team",
+      "published_at": "2015-04-06T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; David Radcliffe is the announcement subject"
+    },
+    {
+      "slug": "cloud-city-and-ruby-together",
+      "title": "Cloud City and Ruby Together",
+      "published_at": "2015-04-08T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; André is mentioned as an employee"
+    },
+    {
+      "slug": "april-2015-monthly-update",
+      "title": "April 2015 Monthly Update",
+      "published_at": "2015-04-19T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré & the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "may-2015-monthly-update",
+      "title": "May 2015 Monthly Update",
+      "published_at": "2015-05-18T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré & the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "june-2015-monthly-update",
+      "title": "June 2015 Monthly Update",
+      "published_at": "2015-07-13T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "project-codes-of-conduct",
+      "title": "Project Codes Of Conduct",
+      "published_at": "2015-07-15T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "coraline-ada-ehmke"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "— André, Coraline Ada, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "july-2015-monthly-update",
+      "title": "July 2015 Monthly Update",
+      "published_at": "2015-07-18T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "august-2015-monthly-update",
+      "title": "August 2015 Monthly Update",
+      "published_at": "2015-08-18T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "september-2015-monthly-update",
+      "title": "September 2015 Monthly Update",
+      "published_at": "2015-09-23T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "october-2015-monthly-update",
+      "title": "October 2015 Monthly Update",
+      "published_at": "2015-10-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "november-2015-monthly-update",
+      "title": "November 2015 Monthly Update",
+      "published_at": "2015-11-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "december-2015-monthly-update",
+      "title": "December 2015 Monthly Update",
+      "published_at": "2015-12-31T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "january-2016-monthly-update",
+      "title": "January 2016 Monthly Update",
+      "published_at": "2016-02-01T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "february-2016-monthly-update",
+      "title": "February 2016 Monthly Update",
+      "published_at": "2016-02-29T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "march-2016-monthly-update",
+      "title": "March 2016 Monthly Update",
+      "published_at": "2016-03-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "april-2016-monthly-update",
+      "title": "April 2016 Monthly Update",
+      "published_at": "2016-04-28T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "lynn-cyrin"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré, Lynn, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "may-2016-monthly-update",
+      "title": "May 2016 Monthly Update",
+      "published_at": "2016-05-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "lynn-cyrin",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nLynn, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "june-2016-monthly-update",
+      "title": "June 2016 Monthly Update",
+      "published_at": "2016-06-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "lynn-cyrin",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nLynn, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "july-2016-monthly-update",
+      "title": "July 2016 Monthly Update",
+      "published_at": "2016-07-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "lynn-cyrin"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nLynn and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "august-2016-monthly-update",
+      "title": "August 2016 Monthly Update",
+      "published_at": "2016-08-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "lynn-cyrin",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nLynn, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "a-year-of-ruby-together",
+      "title": "A Year Of Ruby Together",
+      "published_at": "2016-09-27T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the first-person narrator is unnamed"
+    },
+    {
+      "slug": "september-2016-monthly-update",
+      "title": "September 2016 Monthly Update",
+      "published_at": "2016-09-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "lynn-cyrin",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nLynn, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "october-2016-monthly-update",
+      "title": "October 2016 Monthly Update",
+      "published_at": "2016-10-31T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "lynn-cyrin",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nLynn, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "november-2016-monthly-update",
+      "title": "November 2016 Monthly Update",
+      "published_at": "2016-11-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "lynn-cyrin"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré, Lynn and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "december-2016-monthly-update",
+      "title": "December 2016 Monthly Update",
+      "published_at": "2017-01-21T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "lynn-cyrin"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré, Lynn, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "january-and-february-2017-monthly-update",
+      "title": "January and February 2017 Monthly Update",
+      "published_at": "2017-03-08T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "march-2017-monthly-update",
+      "title": "March 2017 Monthly Update",
+      "published_at": "2017-04-18T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "joel-watson"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré, Joel and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "april-2017-monthly-update",
+      "title": "April 2017 Monthly Update",
+      "published_at": "2017-05-13T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "may-and-june-2017-monthly-update",
+      "title": "May and June 2017 Monthly Update",
+      "published_at": "2017-07-05T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "july-2017-monthly-update",
+      "title": "July 2017 Monthly Update",
+      "published_at": "2017-08-07T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "august-2017-monthly-update",
+      "title": "August 2017 Monthly Update",
+      "published_at": "2017-09-19T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "september-2017-monthly-update",
+      "title": "September 2017 Monthly Update",
+      "published_at": "2017-10-15T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team",
+        "— Christoph Olszowka, @thedeadserious"
+      ]
+    },
+    {
+      "slug": "october-and-november-2017-monthly-update",
+      "title": "October and November 2017 Monthly Update",
+      "published_at": "2017-12-13T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team",
+        "— Christoph"
+      ]
+    },
+    {
+      "slug": "december-monthly-and-2017-yearly-update",
+      "title": "December Monthly and 2017 Yearly Update",
+      "published_at": "2018-01-07T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time, André and the Ruby Together team",
+        "— Christoph"
+      ]
+    },
+    {
+      "slug": "january-2018-monthly-update",
+      "title": "January 2018 Monthly Update",
+      "published_at": "2018-02-01T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "See you next month! Best, Christoph"
+      ]
+    },
+    {
+      "slug": "february-2018-monthly-update",
+      "title": "February 2018 Monthly Update",
+      "published_at": "2018-03-05T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "See you next month! Christoph"
+      ]
+    },
+    {
+      "slug": "march-2018-monthly-update",
+      "title": "March 2018 Monthly Update",
+      "published_at": "2018-04-06T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best,\nChristoph"
+      ]
+    },
+    {
+      "slug": "april-22-board-meeting-results",
+      "title": "April 22 Board Meeting Results",
+      "published_at": "2018-04-25T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; board attendees are named, not signers"
+    },
+    {
+      "slug": "april-2018-monthly-update",
+      "title": "April 2018 Monthly Update",
+      "published_at": "2018-05-07T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André, and the Ruby Together Team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "may-2018-monthly-update",
+      "title": "May 2018 Monthly Update",
+      "published_at": "2018-06-06T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "june-2018-monthly-update",
+      "title": "June 2018 Monthly Update",
+      "published_at": "2018-07-09T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "july-2018-monthly-update",
+      "title": "July 2018 Monthly Update",
+      "published_at": "2018-08-08T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "august-2018-monthly-update",
+      "title": "August 2018 Monthly Update",
+      "published_at": "2018-09-10T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "announcing-ruby-me",
+      "title": "Announcing Ruby Me",
+      "published_at": "2018-09-18T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; Coraline Ada is named as the program designer"
+    },
+    {
+      "slug": "september-2018-monthly-update",
+      "title": "September 2018 Monthly Update",
+      "published_at": "2018-10-10T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "october-2018-monthly-update",
+      "title": "October 2018 Monthly Update",
+      "published_at": "2018-11-05T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "november-2018-monthly-update",
+      "title": "November 2018 Monthly Update",
+      "published_at": "2018-12-08T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until 2019,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "announcing-project-proposals",
+      "title": "Announcing Project Proposals",
+      "published_at": "2018-12-19T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "december-monthly-and-2018-yearly-update",
+      "title": "December Monthly and 2018 Yearly Update",
+      "published_at": "2019-02-09T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "january-february-2019-monthly-update",
+      "title": "January February 2019 Monthly Update",
+      "published_at": "2019-03-13T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "stephanie-morillo",
+        "andre-2",
+        "david-rodriguez",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nStephanie, André and the Ruby Together team",
+        "Best regards, David",
+        "See you again soon,\n\nDavid.",
+        "Best, Christoph"
+      ]
+    },
+    {
+      "slug": "march-2019-monthly-update",
+      "title": "March 2019 Monthly Update",
+      "published_at": "2019-04-08T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2",
+        "david-rodriguez"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team",
+        "Best,\n\nDavid.",
+        "> > Best, > > David."
+      ]
+    },
+    {
+      "slug": "april-2019-monthly-update",
+      "title": "April 2019 Monthly Update",
+      "published_at": "2019-05-15T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "may-2019-monthly-update",
+      "title": "May 2019 Monthly Update",
+      "published_at": "2019-06-10T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "career-switching-into-code",
+      "title": "Career Switching Into Code",
+      "published_at": "2019-06-30T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; Alicia is the profile subject"
+    },
+    {
+      "slug": "helping-everyone-learn-to-code",
+      "title": "Helping Everyone Learn To Code",
+      "published_at": "2019-07-07T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; project participants are subjects and sources"
+    },
+    {
+      "slug": "june-2019-monthly-update",
+      "title": "June 2019 Monthly Update",
+      "published_at": "2019-07-08T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nAndré and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "growing-ruby-together",
+      "title": "Growing Ruby Together",
+      "published_at": "2019-10-17T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "matthew-solt"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Matthew Solt, Community Growth for Ruby Together"
+      ]
+    },
+    {
+      "slug": "march-2020-monthly-update",
+      "title": "March 2020 Monthly Update",
+      "published_at": "2020-04-02T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team",
+        "— André",
+        "I hope you all get through the ongoing crisis well and wish you all the best, Chris"
+      ]
+    },
+    {
+      "slug": "april-2020-monthly-update",
+      "title": "April 2020 Monthly Update",
+      "published_at": "2020-04-28T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team",
+        "— André",
+        "Best and stay safe, Chris"
+      ]
+    },
+    {
+      "slug": "may-2020-monthly-update",
+      "title": "May 2020 Monthly Update",
+      "published_at": "2020-06-09T00:00:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team",
+        "See you next month! — André"
+      ]
+    },
+    {
+      "slug": "june-2020-monthly-update",
+      "title": "June 2020 Monthly Update",
+      "published_at": "2020-07-20T22:50:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "july-2020-monthly-update",
+      "title": "July 2020 Monthly Update",
+      "published_at": "2020-08-19T21:07:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "august-2020-monthly-update",
+      "title": "August 2020 Monthly Update",
+      "published_at": "2020-09-21T18:28:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "september-2020-monthly-update",
+      "title": "September 2020 Monthly Update",
+      "published_at": "2020-10-19T21:39:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team",
+        "Best, Chris"
+      ]
+    },
+    {
+      "slug": "october-2020-monthly-update",
+      "title": "October 2020 Monthly Update",
+      "published_at": "2020-11-24T19:16:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "five-things-to-be-grateful-for-in-the-ruby-together-community",
+      "title": "Five Things To Be Grateful For in the Ruby Together Community",
+      "published_at": "2020-12-15T20:42:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; named community members are subjects"
+    },
+    {
+      "slug": "november-2020-monthly-update",
+      "title": "November 2020 Monthly Update",
+      "published_at": "2020-12-17T22:19:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "december-2020-monthly-update",
+      "title": "December 2020 Monthly Update",
+      "published_at": "2021-01-18T17:28:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "january-2021-monthly-update",
+      "title": "January 2021 Monthly Update",
+      "published_at": "2021-02-17T17:45:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "february-2021-monthly-update",
+      "title": "February 2021 Monthly Update",
+      "published_at": "2021-03-19T17:53:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team",
+        "Best, Chris"
+      ]
+    },
+    {
+      "slug": "march-2021-monthly-update",
+      "title": "March 2021 Monthly Update",
+      "published_at": "2021-04-19T20:58:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "april-2021-monthly-update",
+      "title": "April 2021 Monthly Update",
+      "published_at": "2021-05-20T19:53:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka",
+        "colby-swandale"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team",
+        "Best, Chris",
+        "– Colby"
+      ]
+    },
+    {
+      "slug": "may-2021-monthly-update",
+      "title": "May 2021 Monthly Update",
+      "published_at": "2021-06-18T21:53:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team",
+        "Best, Chris"
+      ]
+    },
+    {
+      "slug": "a-new-approach-to-documentation--ruby-api-",
+      "title": "A New Approach to Documentation: Ruby API ",
+      "published_at": "2021-07-01T16:51:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; Colby is the profile subject"
+    },
+    {
+      "slug": "june-2021-monthly-update",
+      "title": "June 2021 Monthly Update",
+      "published_at": "2021-07-21T00:10:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "a-vision-for-ethics-in-open-source-software",
+      "title": "A Vision For Ethics In Open Source Software",
+      "published_at": "2021-08-11T19:16:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; Coraline Ada is the profile subject"
+    },
+    {
+      "slug": "july-2021-monthly-update",
+      "title": "July 2021 Monthly Update",
+      "published_at": "2021-08-24T19:29:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "ruby-in-google-summer-of-code-2021",
+      "title": "Ruby In Google Summer of Code 2021",
+      "published_at": "2021-09-07T17:19:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; students and maintainers are interview subjects"
+    },
+    {
+      "slug": "august-2021-monthly-update",
+      "title": "August 2021 Monthly Update",
+      "published_at": "2021-09-16T22:29:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "falling-back-on-our-strengths",
+      "title": "Falling Back On Our Strengths",
+      "published_at": "2021-10-18T20:13:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; quoted members are sources"
+    },
+    {
+      "slug": "september-2021-monthly-update",
+      "title": "September 2021 Monthly Update",
+      "published_at": "2021-10-18T20:20:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2",
+        "christoph-olszowka"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team",
+        "Best, Chris"
+      ]
+    },
+    {
+      "slug": "ruby-together-and-ruby-central--coming-together",
+      "title": "Ruby Together and Ruby Central, coming together",
+      "published_at": "2021-10-21T00:11:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "the-new-ruby-central-and-how-we-got-here",
+      "title": "The New Ruby Central and How We Got Here",
+      "published_at": "2021-11-10T20:35:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-together"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational account of the merger"
+    },
+    {
+      "slug": "october-2021-monthly-update",
+      "title": "October 2021 Monthly Update",
+      "published_at": "2021-11-18T21:14:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "november-2021-monthly-update",
+      "title": "November 2021 Monthly Update",
+      "published_at": "2021-12-17T19:22:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "december-2021-monthly-update",
+      "title": "December 2021 Monthly Update",
+      "published_at": "2022-01-18T22:41:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "january-2022-monthly-update",
+      "title": "January 2022 Monthly Update",
+      "published_at": "2022-02-14T19:41:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "february-2022-monthly-update",
+      "title": "February 2022 Monthly Update",
+      "published_at": "2022-03-14T21:14:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "march-2022-monthly-update",
+      "title": "March 2022 Monthly Update",
+      "published_at": "2022-04-18T16:11:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "countdown-to-railsconf2022-",
+      "title": "Countdown to RailsConf2022!",
+      "published_at": "2022-05-02T21:12:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the first-person blogger is unnamed"
+    },
+    {
+      "slug": "railsconf2022-speaker-spotlight--adam-cuppy",
+      "title": "RailsConf2022 Speaker Spotlight: Adam Cuppy",
+      "published_at": "2022-05-02T21:16:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the named speaker is the interview subject"
+    },
+    {
+      "slug": "railsconf2022-speaker-spotlight--kevin-murphy",
+      "title": "RailsConf2022 Speaker Spotlight: Kevin Murphy",
+      "published_at": "2022-05-05T18:41:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the named speaker is the interview subject"
+    },
+    {
+      "slug": "railsconf2022-speaker-spotlight--andy-andrea",
+      "title": "RailsConf2022 Speaker Spotlight: Andy Andrea",
+      "published_at": "2022-05-11T19:13:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the named speaker is the interview subject"
+    },
+    {
+      "slug": "railsconf-on-tracks",
+      "title": "RailsConf On Tracks",
+      "published_at": "2022-05-12T18:14:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; track organizers are quoted sources"
+    },
+    {
+      "slug": "railsconf2022-speaker-spotlight--vladimir-dementyev",
+      "title": "RailsConf2022 Speaker Spotlight: Vladimir Dementyev",
+      "published_at": "2022-05-16T17:07:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the named speaker is the interview subject"
+    },
+    {
+      "slug": "april-2022-monthly-update",
+      "title": "April 2022 Monthly Update",
+      "published_at": "2022-05-26T15:46:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "railsconf--home-edition-2022-speaker-spotlight--thomas-countz",
+      "title": "RailsConf: Home Edition 2022 Speaker Spotlight: Thomas Countz",
+      "published_at": "2022-06-13T17:22:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the named speaker is the interview subject"
+    },
+    {
+      "slug": "may-2022-monthly-update",
+      "title": "May 2022 Monthly Update",
+      "published_at": "2022-06-23T23:28:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "june-2022-monthly-update",
+      "title": "June 2022 Monthly Update",
+      "published_at": "2022-07-22T18:43:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "ruby-shield",
+      "title": "Ruby Central announces Ruby Shield, a partnership between Ruby Central and Shopify",
+      "published_at": "2022-08-10T09:34:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; organisational announcement"
+    },
+    {
+      "slug": "july-2022-monthly-update",
+      "title": "July 2022 Monthly Update",
+      "published_at": "2022-08-18T21:32:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André, and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "5-reasons-to-turn-that-idea-into-a-rubyconf-2022-talk-",
+      "title": "5 Reasons To Turn That Idea Into A RailsConf or RubyConf Talk",
+      "published_at": "2022-08-18T21:42:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; Kyle d’Oliveira is credited for a quotation"
+    },
+    {
+      "slug": "august-2022-monthly-update",
+      "title": "August 2022 Monthly Update",
+      "published_at": "2022-09-19T21:11:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "2022-news",
+      "title": "Ruby Central Welcomes New Executive Director, Neil MacGovern",
+      "published_at": "2022-09-29T09:30:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; Neil MacGovern is the announcement subject"
+    },
+    {
+      "slug": "sept--2022-monthly-update",
+      "title": "Sept. 2022 Monthly Update",
+      "published_at": "2022-10-21T23:07:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "rubyconf2022-speaker-spotlight--lori-olson",
+      "title": "RubyConf2022 Speaker Spotlight: Lori Olson",
+      "published_at": "2022-11-03T18:31:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; the named speaker is the interview subject"
+    },
+    {
+      "slug": "navigating-rubyconf2022-as-a-newcomer",
+      "title": "Navigating RubyConf2022 As A Newcomer",
+      "published_at": "2022-11-09T02:57:00Z",
+      "expected_current_authors": [
+        "andre-2"
+      ],
+      "authors": [
+        "ruby-central"
+      ],
+      "basis": "unsigned",
+      "evidence": [],
+      "note": "no signature; attendees and guides are quoted sources"
+    },
+    {
+      "slug": "october-2022-monthly-update",
+      "title": "October 2022 Monthly Update",
+      "published_at": "2022-11-28T23:36:37Z",
+      "expected_current_authors": [
+        "irene"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Together team"
+      ]
+    },
+    {
+      "slug": "november-2022-monthly-update",
+      "title": "November 2022 Monthly Update",
+      "published_at": "2022-12-21T15:30:40Z",
+      "expected_current_authors": [
+        "irene"
+      ],
+      "authors": [
+        "irene",
+        "andre-2"
+      ],
+      "basis": "signed",
+      "evidence": [
+        "Until next time,\nIrene, André and the Ruby Central team"
+      ]
+    }
+  ]
+}

@@ -23,6 +23,26 @@
   margin: 0;
 }
 
+.post-header__authors {
+  font-size: var(--font-size--body-small);
+}
+
+.post-header__authors:empty {
+  display: none;
+}
+
+.post-header__authors li {
+  display: inline;
+}
+
+.post-header__authors li:first-child::before {
+  content: "By ";
+}
+
+.post-header__authors li + li::before {
+  content: ", ";
+}
+
 .post h2 {
   border-bottom: var(--border--light);
 }
